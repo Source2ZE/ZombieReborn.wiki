@@ -10,7 +10,7 @@
 - The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 - Both the `game_text` entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
 - `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
-- The `game_ui`, `player_speedmod`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
+- The `game_ui`, `player_speedmod`, `game_score` and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 - HUD health does not properly show more than 3 digits.
 - HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
 - Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
