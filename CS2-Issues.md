@@ -1,5 +1,6 @@
 ## This is a list of current CS2 issues that we'd like Valve to fix:
 - ### `LoadKeyValues` can load a file from anywhere on the disk.
+- `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps.
 - Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
 - There is currently no way to edit the properties of existing entities: The `AddOutput` hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
 - Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
