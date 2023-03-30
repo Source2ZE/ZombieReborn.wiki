@@ -10,6 +10,7 @@
 - The `player_chat` game event does not fire when players send chat messages.
 - The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 - Both the `game_text` entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
+- `Warning()` vscript function does not work
 - `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 - The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 - HUD health does not properly show more than 3 digits.
