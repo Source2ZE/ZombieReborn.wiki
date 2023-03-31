@@ -19,7 +19,7 @@
 
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
-* Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
 * HUD health does not properly show more than 3 digits.
-* Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
 * `game_round_end` entity is missing
+* Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
+* Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
