@@ -1,18 +1,24 @@
-## This is a list of current CS2 issues that we'd like Valve to fix:
+# This is a list of current CS2 issues that we'd like Valve to fix:
+## Could pose an actual security risk
 - ### `LoadKeyValues` can load a file from anywhere on the disk.
+
+## High priority for mappers / community servers
 - `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps.
-- Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
 - There is currently no way to edit the properties of existing entities: The `AddOutput` hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
+- `Convars:RegisterCommand` only prints that a convar was registered without actually registering it.
+- The `player_chat` game event does not fire when players send chat messages.
+- The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
+
+## Medium priority for mappers / community servers
 - Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
 - Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
 - Surf ramps clip the player at the top and bottom, as if there's a protruding edge somehow, this was not an issue in HL:A.
-- `Convars:RegisterCommand` only prints that a convar was registered without actually registering it.
-- The `player_chat` game event does not fire when players send chat messages.
 - The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 - Both the `game_text` entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
-- `Warning()` vscript function does not work
 - `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
-- The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
-- HUD health does not properly show more than 3 digits.
+
+## Minor inconveniences
 - HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
+- Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
+- HUD health does not properly show more than 3 digits.
 - Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
