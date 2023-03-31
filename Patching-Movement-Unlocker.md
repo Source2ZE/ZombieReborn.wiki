@@ -1,10 +1,10 @@
+# DO NOT RUN ANY OF THIS WITHOUT `-insecure`, YOU WILL RISK A VAC BAN
+
 Long term we'll need some plugin system to implement this patch at runtime of course, but for now:
 - Patch `\x0F\x28\xC3\xF3\x0F\x59\xE3\xF3\x0F\x59\x47\x34\xF3\x0F\x59\x5F\x38\xF3\x0F\x11\x47\x34\xF3\x0F\x11\x67\x30\xF3\x0F\x11\x5F\x38` as all NOP (`\x90`) in server.dll
 
 **OR**
 - Patch the first byte of `\x76\x2A\xF2\x0F\x10\x57\x30` to `\xEB` (alternate method by xen that skips some more instructions)
-
-**DO NOT RUN ANY OF THIS WITHOUT `-insecure`, YOU WILL RISK A VAC BAN**
 
 We're not uploading any pre-patched .dll here just to avoid problems with this & mismatched game versions, if you can patch you should know what you're doing.
 
