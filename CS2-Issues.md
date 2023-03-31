@@ -1,9 +1,9 @@
 # This is a list of current CS2 issues that we'd like Valve to fix:
 ## Could pose an actual security risk
-- ### `LoadKeyValues` can load a file from anywhere on the disk.
+- ### `LoadKeyValues()` vscript function can load a file from anywhere on the disk.
 
 ## High priority for mappers / community servers
-- `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps.
+- `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control.
 - There is currently no way to edit the properties of existing entities: The `AddOutput` hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
 - `Convars:RegisterCommand` only prints that a convar was registered without actually registering it.
 - The `player_chat` game event does not fire when players send chat messages.
