@@ -13,7 +13,7 @@
 * Surf ramps clip the player at the top and bottom, as if there's a protruding edge somehow, this was not an issue in HL:A.
 * Both the `game_text` entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
-`UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
+* `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
 
 ## Minor inconveniences
