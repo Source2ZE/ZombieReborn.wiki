@@ -5,7 +5,6 @@
 ## High priority for mappers / community servers
 * `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control.
 * There is currently no way to edit the properties of existing entities: The `AddOutput` hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
-* `Convars:RegisterCommand` only prints that a convar was registered without actually registering it.
 * The `player_chat` game event does not fire when players send chat messages.
 * The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 
@@ -23,3 +22,6 @@
 * `game_round_end` entity is missing
 * Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
 * Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
+
+## Fixed issues
+* `Convars:RegisterConvar` only prints that a convar was registered without actually registering it.
