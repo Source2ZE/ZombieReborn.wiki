@@ -22,6 +22,3 @@
 * `game_round_end` entity is missing
 * Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
 * Right-clicking the ingame console and selecting "Save to log" will error out due to a missing panorama resource.
-
-# Fixed issues
-* `Convars:RegisterConvar` only prints that a convar was registered without actually registering it.
