@@ -10,6 +10,7 @@
 
 ## Medium priority for mappers / community servers
 * Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
+* Players become unable to swim up if they touch the ground underwater.
 * Surf ramps clip the player at the top and bottom, as if there's a protruding edge somehow, this was not an issue in HL:A.
 * Both the `game_text` entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
