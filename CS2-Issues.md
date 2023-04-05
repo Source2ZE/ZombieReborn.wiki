@@ -21,6 +21,7 @@
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
 * HUD health does not properly show more than 3 digits.
+* Firing `KillHierarchy` at a player pawn crashes the server. It should behave like `Kill` and kick the player instead.
 * `game_round_end` entity is missing
 * Missing monitor shader for `info_offscreen_panorama_texture`, and missing `info_offscreen_movie_texture` entity.
 * Volumetric fog seemingly doesn't work at all.
