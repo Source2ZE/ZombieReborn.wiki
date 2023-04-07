@@ -5,6 +5,7 @@
 ## High priority for mappers / community servers
 * `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control.
 * There is currently no way to edit the properties of existing entities: The `AddOutput` hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
+* Players cannot slide while on the ground due to an additional speed clamp seen in CS:GO's `CGameMovement::WalkMove`. This completely prevents knockback from bullets and pushing players on the ground. We would love to have a replicated convar for this behavior so clients can properly predict it.
 * The `player_chat` game event does not fire when players send chat messages.
 * The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 
