@@ -8,6 +8,7 @@
 * Players cannot slide while on the ground due to an additional speed clamp seen in CS:GO's `CGameMovement::WalkMove`. This completely prevents knockback from bullets and pushing players on the ground. We would love to have a replicated convar for this behavior so clients can properly predict it.
 * The `player_chat` game event does not fire when players send chat messages.
 * The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
+* Players ducking or unducking inside a trigger will re-touch it.
 
 ## Medium priority for mappers / community servers
 * Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
