@@ -9,6 +9,7 @@
 * The `player_chat` game event does not fire when players send chat messages.
 * The `game_ui`, `player_speedmod`, `game_score`, and `game_money` entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 * Players ducking or unducking inside a trigger will re-touch it.
+* Weapons placed in maps or spawned via vscript will hit an assert in client that exits the game.
 
 ## Medium priority for mappers / community servers
 * Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
@@ -19,6 +20,7 @@
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 * `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
+* Convars that are registered via vscript are persistent across maps and their values are not reset upon re-registering.
 
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
