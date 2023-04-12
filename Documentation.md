@@ -67,7 +67,7 @@ _Default values are shipped, but they can be easily changed_
 }
 ```
 
-* And some properties that _should_ only be applied to Zombies, but it is not limited to only Zombies
+* And some properties that _should_ only be applied to Zombies, but it is not limited to only them
 
 ```
 "health_regen_count" = 250
