@@ -63,7 +63,7 @@ _Default values are shipped, but they can be easily changed_
 	r = 255
 	g = 255
 	b = 255
-	}
+}
 ```
 
 * And some properties that _should_ only be applied to Zombies, but it is not limited to only Zombies
