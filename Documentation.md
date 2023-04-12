@@ -16,7 +16,7 @@ _It will appear as an invalid output, but it will work on a live server._
 * zr_infect_spawn_time_max - The maximum time in which MotherZombies can spawn after roundstart
 * zr_infect_spawn_mz_ratio - The ratio of all players to MotherZombies to be spawned
 * zr_infect_spawn_mz_min_count - The minimum number of MotherZombies that can be spawned
-* zr_knockback_scale - Global knockback scale
+* zr_knockback_scale - Global knockback scale applied to all weapons
 
 ***
 ## Config files
