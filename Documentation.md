@@ -26,28 +26,54 @@ _Default values are shipped, but they can be easily changed_
 * In this file, you can specify the knockback per weapon, which is multiplied by the existing global knockback scale.
 * We package some default knockback values, such as below, but these can be changed at ease
 
-![image](https://user-images.githubusercontent.com/47224085/231470137-00beea0f-c236-44ff-987c-d508ad46105f.png)
+```
+"hegrenade"
+{
+	"knockback" = 3.0
+}
+"inferno" // molotov and incgrenade knockback
+{
+	"knockback" = 5.0
+}
+```
 
 ### playerclass.cfg
 * This file allows you to edit the "classes" as previously seen in Zombie:Reloaded. It is a significantly more flexible approach, allowing inheritence from the default class.
 * Each team has a base class, Humans and Zombies, several properties can be edited in each "Base" class, alongside other variations of the "Base" class (for different models, health values, etc.)
 * Multiple models are allowed per class/subclass, where if multiple are specified, one will be chosen at random per player
 
-![image](https://user-images.githubusercontent.com/47224085/231471307-4e06f890-942c-49ed-95f0-781727d7a7f7.png)
+```
+"model"
+{
+	1 = "characters/models/ctm_swat/ctm_swat_variante.vmdl"
+	2 = "characters/models/ctm_swat/ctm_swat_variantf.vmdl"
+	3 = "characters/models/ctm_swat/ctm_swat_varianth.vmdl"
+	...
+}
+```
 
 * We have several properties that can be applied to both Humans and Zombies
 
-![image](https://user-images.githubusercontent.com/47224085/231471723-119d65e3-491d-4df8-b223-c3edb45b116b.png)
-
+```
+"health" = 100
+"speed" = 1.0
+"scale" = 1.0
+"gravity" = 1.0
+"color" = {
+	r = 255
+	g = 255
+	b = 255
+	}
+```
 
 * And some properties that _should_ only be applied to Zombies, but it is not limited to only Zombies
 
-![image](https://user-images.githubusercontent.com/47224085/231471966-a38a8fa7-c293-4d87-bf44-060dfa49e2d6.png)
+```
+"health_regen_count" = 250
+"health_regen_interval" = 5
+```
 
 * Alongside that, we apply a default MotherZombie class to all those who are picked to be the first infected
-
-![image](https://user-images.githubusercontent.com/47224085/231472257-2c3afe91-1a0a-4ce4-8844-cd44e13a7b6c.png)
-
 
 _All of these values can be easily edited, the .cfg files can be found in cfg/zr/_
 
