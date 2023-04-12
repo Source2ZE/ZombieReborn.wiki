@@ -40,6 +40,7 @@ _Default values are shipped, but they can be easily changed_
 ### playerclass.cfg
 * This file allows you to edit the "classes" as previously seen in Zombie:Reloaded. It is a significantly more flexible approach, allowing inheritence from the default class.
 * Each team has a base class, Humans and Zombies, several properties can be edited in each "Base" class, alongside other variations of the "Base" class (for different models, health values, etc.)
+* Alongside that, we apply a default MotherZombie class to all those who are picked to be the first infected
 * Multiple models are allowed per class/subclass, where if multiple are specified, one will be chosen at random per player
 
 ```
@@ -72,8 +73,6 @@ _Default values are shipped, but they can be easily changed_
 "health_regen_count" = 250
 "health_regen_interval" = 5
 ```
-
-* Alongside that, we apply a default MotherZombie class to all those who are picked to be the first infected
 
 _All of these values can be easily edited, the .cfg files can be found in cfg/zr/_
 
