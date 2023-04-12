@@ -11,12 +11,14 @@ _It will appear as an invalid output, but it will work on a live server._
 
 ***
 ## Convars
-* zr_infect_spawn_type - The spawn type for MotherZombies (0 - Crowdspawn, 1 - Teleport to spawn)
-* zr_infect_spawn_time_min - The minimum time in which MotherZombies can spawn after roundstart
-* zr_infect_spawn_time_max - The maximum time in which MotherZombies can spawn after roundstart
-* zr_infect_spawn_mz_ratio - The ratio of all players to MotherZombies to be spawned
-* zr_infect_spawn_mz_min_count - The minimum number of MotherZombies that can be spawned
-* zr_knockback_scale - Global knockback scale applied to all weapons
+* zr_infect_spawn_type - (default 1) The spawn type for MotherZombies (0 - Crowdspawn, 1 - Teleport to spawn)
+* zr_infect_spawn_time_min - (default 15) The minimum time in which MotherZombies can spawn after roundstart
+* zr_infect_spawn_time_max - (default 15) The maximum time in which MotherZombies can spawn after roundstart
+* zr_infect_spawn_mz_ratio - (default 7) The ratio of all players to MotherZombies to be spawned
+* zr_infect_spawn_mz_min_count - (default 2) The minimum number of MotherZombies that can be spawned
+* zr_knockback_scale - (default 5) Global knockback scale applied to all weapons
+
+_Default values are shipped, but they can be easily changed_
 
 ***
 ## Config files
