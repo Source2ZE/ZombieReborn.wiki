@@ -18,7 +18,6 @@ _It will appear as an invalid output, but it will work on a live server_
 * `zr_infect_spawn_mz_min_count` (default 2) | The minimum number of MotherZombies that can be spawned
 * `zr_knockback_scale` (default 5) | Global knockback scale applied to all weapons
 
-_Default values are shipped, but they can be easily changed_
 
 ***
 ## Config files
