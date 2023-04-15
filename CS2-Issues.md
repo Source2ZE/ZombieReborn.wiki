@@ -1,6 +1,6 @@
 # This is a list of current CS2 issues that we'd like Valve to fix:
 ## Could pose an actual security risk
-* `LoadKeyValues()` vscript function can load a file from anywhere on the disk.
+* `LoadKeyValues()` vscript function can load a file from anywhere on the disk, rather than just from the game folders.
 
 ## High priority for mappers / community servers
 * `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control.
