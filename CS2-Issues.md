@@ -21,6 +21,7 @@
 * `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
 * Convars that are registered via vscript are persistent across maps and their values are not reset upon re-registering.
+* `sv_autobunnyhopping 1` does not function correctly
 
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
