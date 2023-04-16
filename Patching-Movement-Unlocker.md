@@ -1,6 +1,12 @@
 # DO NOT RUN ANY OF THIS WITHOUT `-insecure`, YOU WILL RISK A VAC BAN
 
-Long term we'll need some plugin system to implement this patch at runtime of course, but for now:
+## What is this?
+
+Both CS:GO and the private CS:2 test clamp player move velocity, unlike other source titles like CS:S. This means that players will not be pushed when certain maps or game modes apply velocity, e.g. pushes on Surf ramps or when applying knock back force on zombies. The current solution, using [Sourcemod plugins](https://forums.alliedmods.net/showthread.php?t=255298), has been to remove the clamping altogether. The patch below is a workaround in CS:2, overriding server.dll to disable the clamping. Given that this is crucial for community game modes like Surf, KZ, and Zombie Escape, the ideal way going forward would be that Valve provides a server cvar.
+
+## Working Movement Unlocked patch on CS:2
+
+Long term we'll need Valve to implement a cvar, or in the worst case some plugin system to implement this patch at runtime as currently happens in CS:GO. For now:
 - Patch `\x0F\x28\xC3\xF3\x0F\x59\xE3\xF3\x0F\x59\x47\x34\xF3\x0F\x59\x5F\x38\xF3\x0F\x11\x47\x34\xF3\x0F\x11\x67\x30\xF3\x0F\x11\x5F\x38` as all NOP (`\x90`) in server.dll
 
 **OR**
