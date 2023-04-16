@@ -2,7 +2,7 @@
 
 ## What is this?
 
-Both CS:GO and the private CS:2 test clamp player move velocity, unlike other source titles like CS:S. This means that players will not be pushed when certain maps or game modes apply velocity, e.g. pushes on Surf ramps or when applying knock back force on zombies. The current solution, using [Sourcemod plugins](https://forums.alliedmods.net/showthread.php?t=255298), has been to remove the clamping altogether. The patch below is a workaround in CS:2, overriding server.dll to disable the clamping. Given that this is crucial for community game modes like Surf, KZ, and Zombie Escape, the ideal way going forward would be that Valve provides a server cvar.
+Both CS:GO and the private CS:2 test add an additional clamp to player move velocity, unlike other source titles like CS:S. This means that players will not be pushed when certain maps or game modes apply velocity, e.g. pushes on Surf ramps or when applying knock back force on zombies. The current solution, using [Sourcemod plugins](https://forums.alliedmods.net/showthread.php?t=255298), has been to remove the clamping altogether. The patch below is a workaround in CS:2, overriding server.dll to disable the clamping. Given that this is crucial for community game modes like Surf, KZ, and Zombie Escape, the ideal way going forward would be that Valve provides a server cvar.
 
 ## Working Movement Unlocked patch on CS:2
 
