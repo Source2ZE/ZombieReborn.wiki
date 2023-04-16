@@ -20,12 +20,11 @@
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 * `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
-* Convars that are registered via vscript are persistent across maps and their values are not reset upon re-registering.
 * `sv_autobunnyhopping 1` does not function correctly
+* HUD health does not properly show more than 3 digits.
 
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
-* HUD health does not properly show more than 3 digits.
 * Firing `KillHierarchy` at a player pawn crashes the server. It should behave like `Kill` and kick the player instead.
 * The [`game_round_end`](https://developer.valvesoftware.com/wiki/game_round_end) entity is missing.
 * Missing monitor shader for `info_offscreen_panorama_texture`, and missing [`info_offscreen_movie_texture`](https://developer.valvesoftware.com/wiki/Info_offscreen_movie_texture) entity.
