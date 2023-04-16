@@ -3,8 +3,8 @@
 * `LoadKeyValues()` vscript function can load a file from anywhere on the disk by using `..`, rather than being restricted to the game filesystem.
 
 ## High priority for mappers / community servers
-* `sv_downloadurl` does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control (the Steam Workshop sadly is not sufficient enough as is for community servers).
-* There is currently no way to edit the properties of existing entities: The [`AddOutput`](https://developer.valvesoftware.com/wiki/AddOutput) hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in source1).
+* [`sv_downloadurl`](https://developer.valvesoftware.com/wiki/Sv_downloadurl) does not exist, nor any sort of downloadtable, this means we cannot use FastDL which is vital for maps and version control (the Steam Workshop sadly is not sufficient enough as is for community servers).
+* There is currently no way to edit the properties of existing entities: The [`AddOutput`](https://developer.valvesoftware.com/wiki/AddOutput) hammer output does not support keyvalues, and there is no vscript API to do the same (like `__KeyValueFromInt` in Source1).
 * Players cannot slide while on the ground due to an additional speed clamp seen in CS:GO's `CGameMovement::WalkMove`. This completely prevents knockback from bullets and pushing players on the ground. We would love to have a replicated convar that toggles the aforementioned clamping so clients can properly predict it.
 * The `player_chat` game event does not fire when players send chat messages.
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui), [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod), [`game_score`](https://developer.valvesoftware.com/wiki/game_score), and [`game_money`](https://developer.valvesoftware.com/wiki/game_money) entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
