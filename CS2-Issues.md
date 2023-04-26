@@ -9,11 +9,11 @@
 * The `player_chat` game event does not fire when players send chat messages.
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui), [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod), [`game_score`](https://developer.valvesoftware.com/wiki/game_score), and [`game_money`](https://developer.valvesoftware.com/wiki/game_money) entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 * Players ducking or unducking inside a trigger will re-touch it, firing `OnEndTouch` and `OnStartTouch` in the process.
-* Weapons placed in maps or spawned via vscript will hit an assert in client that exits the game.
+* Attempting to pick up a weapon placed in a map or spawned via vscript will hit an assert in the client that exits the game.
 
 ## Medium priority for mappers / community servers
 * Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
-* Players lose movement prediction while standing on an object that is moving downwards, and they appear to float above it.
+* Players lose movement prediction while standing on an object that is moving downwards.
 * Players become unable to swim up if they touch the ground underwater.
 * Surf ramps clip the player at the top and bottom, as if there's a protruding edge somehow, this was not an issue in HL:A.
 * Both the [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
