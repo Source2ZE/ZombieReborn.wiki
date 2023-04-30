@@ -9,6 +9,7 @@
 * The `player_chat` game event does not fire when players send chat messages.
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui), [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod), [`game_score`](https://developer.valvesoftware.com/wiki/game_score), and [`game_money`](https://developer.valvesoftware.com/wiki/game_money) entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 * Attempting to pick up a weapon placed in a map or spawned via vscript will hit an assert in the client that exits the game.
+* If any player on a server is underwater, the underwater sound is played to everyone regardless of whether they're in water.
 * ([Video](https://streamable.com/jivyr2)) Players cannot slide while on the ground due to an additional speed clamp seen in CS:GO's `CGameMovement::WalkMove`. This completely prevents knockback from bullets and pushing players on the ground. We would love to have a replicated convar that toggles the aforementioned clamping so clients can properly predict it.
 * ([Video](https://streamable.com/z147wr)) Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
 * ([Video](https://streamable.com/kt3jwq)) Players lose movement prediction while standing on an object that is moving downwards.
