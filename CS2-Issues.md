@@ -1,4 +1,6 @@
 # This is a list of current CS2 issues that we'd like Valve to fix:
+## Videos coming in a bit
+
 ## Critical or security-related
 * `LoadKeyValues()` vscript function can load a file from anywhere on the disk by using `..`, rather than being restricted to the game filesystem.
 
