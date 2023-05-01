@@ -11,7 +11,7 @@
 * Attempting to pick up a weapon placed in a map or spawned via vscript will hit an assert in the client that exits the game.
 * If any player on a server is underwater, the underwater sound is played to everyone regardless of whether they're in water.
 * There is currently no flashlight or any equivalent available to players.
-* ([Video](https://streamable.com/jivyr2)) Players cannot slide while on the ground due to an additional speed clamp seen in CS:GO's `CGameMovement::WalkMove`. This completely prevents knockback from bullets and pushing players on the ground. We would love to have a replicated convar that toggles the aforementioned clamping so clients can properly predict it.
+* ([Video](https://streamable.com/jivyr2)) A player's ground velocity is always clamped to the max speed of their weapon, this clamp was added to CS:GO's `CGameMovement::WalkMove`. As a result, pushing players on the ground via triggers is severely limited which hurts various modes such as zombies and surf/bhop. This used to be remedied via a plugin that patches out the clamp but a replicated cvar would be ideal to enable prediction.
 * ([Video](https://streamable.com/z147wr)) Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
 * ([Video](https://streamable.com/kt3jwq)) Players lose movement prediction while standing on an object that is moving downwards.
 * ([Video](https://streamable.com/8jbwgr)) The edges of sloped surfaces can often stop players, as if there is protruding geometry.
