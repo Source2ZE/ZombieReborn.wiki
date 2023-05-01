@@ -17,7 +17,7 @@
 * ([Video](https://streamable.com/lfrnn5)) Players ducking or unducking inside a trigger will re-touch it, firing `OnEndTouch` and `OnStartTouch` in the process.
 * ([Video](https://streamable.com/hgtf6r)) Players become unable to swim up if they touch the ground underwater.
 
-[Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/11362461/issues_map.zip)
+[Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/11365324/issues_map.zip)
 
 ## Medium priority for mappers / community servers
 * Both the [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
