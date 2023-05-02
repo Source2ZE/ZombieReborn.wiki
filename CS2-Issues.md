@@ -10,7 +10,6 @@
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui), [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod), [`game_score`](https://developer.valvesoftware.com/wiki/game_score), and [`game_money`](https://developer.valvesoftware.com/wiki/game_money) entities are missing with seemingly no equivalent available as hammer entities or in the vscript API.
 * Attempting to pick up a weapon placed in a map or spawned via vscript will hit an assert in the client that exits the game.
 * If any player on a server is underwater, the underwater sound is played to everyone regardless of whether they're in water.
-* There is currently no flashlight or any equivalent available to players.
 * ([Video](https://streamable.com/jivyr2)) A player's ground velocity is always clamped to the max speed of their weapon, this clamp was added to CS:GO's `CGameMovement::WalkMove`. As a result, pushing players on the ground via triggers is severely limited which hurts various modes such as zombies and surf/bhop. This used to be remedied via a plugin that patches out the clamp but a replicated cvar would be ideal to enable prediction.
 * ([Video](https://streamable.com/z147wr)) Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
 * ([Video](https://streamable.com/kt3jwq)) Players lose movement prediction while standing on an object that is moving downwards.
@@ -25,8 +24,9 @@
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 * `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
-* `sv_autobunnyhopping 1` does not function correctly
+* There is currently no flashlight or any equivalent available to players.
 * HUD health does not properly show more than 3 digits.
+* `sv_autobunnyhopping 1` does not function correctly
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
 * Firing `KillHierarchy` at a player pawn crashes the server. It should behave like `Kill` and kick the player instead.
