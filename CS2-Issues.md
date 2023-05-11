@@ -20,6 +20,7 @@
 [Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/11365324/issues_map.zip)
 
 ## Medium priority for mappers / community servers
+* [`ambient_generic`](https://developer.valvesoftware.com/wiki/Ambient_generic) Volume control is broken, and will only play defined sound events, rather than a raw .mp3/.wav file as in Source1.
 * Both the [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity and `UTIL_MessageText` in the vscript API do not work, possibly due to the removal of vgui elements.
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
 * `UserIDToControllerHScript` has an off-by-one error (needing to add 1 to the input ID) and occasionally does not work at all.
