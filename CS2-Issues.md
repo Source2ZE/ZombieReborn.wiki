@@ -26,7 +26,7 @@
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
 * There is currently no flashlight or any equivalent available to players.
 * HUD health does not properly show more than 3 digits.
-* `sv_autobunnyhopping 1` does not function correctly
+
 ## Minor inconveniences
 * HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
 * Firing `KillHierarchy` at a player pawn crashes the server. It should behave like `Kill` and kick the player instead.
