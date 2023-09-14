@@ -8,7 +8,7 @@ Both CS:GO and the private CS:2 test add an additional clamp to player move velo
 
 Long term we'll need Valve to implement a cvar, or in the worst case some plugin system to implement this patch at runtime as currently happens in CS:GO. For now:
 
-### Patch the first byte of `\x76\x2A\xF2\x0F\x10\x4F\x3C\x0F\x28\xC1\xF2\x0F\x11\x4C\x24\x50` to `\xEB`
+### Patch the first byte of `\x76\x2A\xF2\x0F\x10\x57\x3C\xF3\x0F\x10\x4F\x44\x0F\x28\xC2` to `\xEB`
 
 We're not uploading any pre-patched .dll here just to avoid problems with this & mismatched game versions, if you can patch you should know what you're doing.
 
