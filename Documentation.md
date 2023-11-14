@@ -63,9 +63,7 @@ _It will appear as an invalid output, but it will work on a live server_
 
 ```
 "health" = 100
-"speed" = 1.0
 "scale" = 1.0
-"gravity" = 1.0
 "color" = {
 	r = 255
 	g = 255
