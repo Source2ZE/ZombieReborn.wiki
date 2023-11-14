@@ -59,6 +59,19 @@ _It will appear as an invalid output, but it will work on a live server_
 }
 ```
 
+* Some models have different skins, such as the Isaac Clarke model with 5 skins (skin indexes 0-4). Add a max_skin_index entry for each model index that uses skins, with the max skin index value to use. Skins will be chosen at random per player.
+
+```
+"model"
+{
+	1 = "characters/models/s2ze/isaac_clarke/isaac_clarke.vmdl"
+}
+"max_skin_index"
+{
+	1 = 4
+}
+```
+
 * We have several properties that can be applied to both Humans and Zombies
 
 ```
