@@ -9,7 +9,7 @@
 * ([Video](https://streamable.com/hgtf6r)) Players become unable to swim up if they touch the ground underwater.
 * Players sliding on curved surfaces will very often be stopped or collide with edges, commonly known as a ramp bug in surf.
 
-[Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/11365324/issues_map.zip)
+[Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/13719168/issues_map.zip)
 
 ## Medium priority for mappers / community servers
 * The [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity does not work anymore, possibly due to the removal of vgui elements.
