@@ -9,7 +9,7 @@
 * ([Video](https://streamable.com/z147wr)) Players get stuck on moving objects if they touch them from the sides (i.e. standing on top of them is fine).
 * ([Video](https://streamable.com/kt3jwq)) Players lose movement prediction while standing on an object that is moving downwards.
 * ([Video](https://streamable.com/hgtf6r)) Players become unable to swim up if they touch the ground underwater.
-* Players sliding on curved surfaces will very often be stopped or collide with edges, commonly known as a ramp bug in surf.
+* ([Video](https://streamable.com/lclg8g)) Players sliding on curved surfaces will very often be stopped or collide with edges, commonly known as a ramp bug in surf.
 
 [Map with the above issues](https://github.com/Source2ZE/ZombieReborn/files/13719168/issues_map.zip)
 
