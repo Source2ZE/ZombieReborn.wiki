@@ -15,7 +15,6 @@
 * The [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity does not work anymore, possibly due to the removal of vgui elements.
 * The `IgniteLifetime` hammer input (which was used to burn players) no longer works.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
-* There is currently no flashlight or any equivalent available to players.
 
 ## Minor inconveniences
 * The `player_chat` game event does not fire when players send chat messages.
