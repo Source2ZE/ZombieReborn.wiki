@@ -14,12 +14,11 @@
 
 ## Medium priority for mappers / community servers
 * The [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity does not work anymore, possibly due to the removal of vgui elements.
-* The `IgniteLifetime` hammer input (which was used to burn players) no longer works when fired via vscript, and it seemingly crashes the client if fired using `ent_fire`.
+* The `IgniteLifetime` hammer input (which was used to burn players) no longer works, and it seemingly crashes the client.
 * Entities don't remove their allocated `EntityNames` string when killed, even when the entity is part of a template with name fixup enabled. This can cause an overflow after many rounds on an entity-heavy map.
 * There is currently no flashlight or any equivalent available to players.
 
 ## Minor inconveniences
 * The `player_chat` game event does not fire when players send chat messages.
-* HTML formatting is broken in center hud message when displayed using `ScriptPrintMessageCenter`.
 * Firing `KillHierarchy` at a player pawn crashes the server. It should behave like `Kill` and kick the player instead.
 * The [`game_round_end`](https://developer.valvesoftware.com/wiki/game_round_end) entity is missing.
