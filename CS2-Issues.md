@@ -1,7 +1,6 @@
 # This is a list of current CS2 issues that we'd like Valve to fix:
 
 ## High priority for mappers / community servers
-* Due to the lack of `sv_downloadurl`, servers must repack all maps with their custom content, which leads to excessive filesizes. Ideally **dual-mounting-addons** or some **server-content-addon** pack as a one time download is implemented
 * There is currently no way to edit the properties of existing entities: The [`AddOutput`](https://developer.valvesoftware.com/wiki/AddOutput) hammer entity input does not support keyvalues, and there is no other input to do the same.
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui), [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod), and [`game_score`](https://developer.valvesoftware.com/wiki/game_score) entities are missing with seemingly no equivalent available.
 * ([Video](https://streamable.com/jivyr2)) A player's ground velocity is always clamped to the max speed of their weapon, this clamp was added to CS:GO's `CGameMovement::WalkMove`. As a result, pushing players on the ground via triggers is severely limited which hurts various modes such as zombies and surf/bhop. This used to be remedied via a plugin that patches out the clamp but a replicated cvar would be ideal to enable prediction.
