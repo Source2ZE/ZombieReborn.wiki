@@ -2,7 +2,6 @@
 
 ## High priority for mappers / community servers
 * The import tools cannot properly read CSGO vpks since a recent update addressing missing shaders
-* Workshop maps do not properly update on a dedicated server, however clients will recieve the updates properly
 * There is currently no way to edit the properties of existing entities: The [`AddOutput`](https://developer.valvesoftware.com/wiki/AddOutput) hammer entity input does not support keyvalues, and there is no other input to do the same.
 * The [`game_ui`](https://developer.valvesoftware.com/wiki/game_ui) and [`player_speedmod`](https://developer.valvesoftware.com/wiki/player_speedmod) entities are missing with seemingly no equivalent available.
 * The [`game_text`](https://developer.valvesoftware.com/wiki/game_text) entity does not work anymore, possibly due to the removal of VGUI.
