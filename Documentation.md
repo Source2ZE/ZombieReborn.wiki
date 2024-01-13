@@ -56,17 +56,26 @@ _It will appear as an invalid output, but it will work on a live server_
 
 ### playerclass.cfg
 * This file allows you to edit the "classes" as previously seen in Zombie:Reloaded. It is a significantly more flexible approach, allowing chained inheritance from other classes
-* Classes that specify a base class inherit everything from that class, other than `enabled` and `team_default`
-* Each player will be randomly assigned a class that has `team_default` enabled for their team
+* Each player will be randomly assigned a class that has `team_default` enabled for their team (for now)
 * Alongside that, mother zombies will always be assigned the `MotherZombie` class, if it exists
+* Classes that specify a base class inherit everything from that class, other than `enabled` and `team_default`
 
 ```
-"model"
+"HumanClass1"
 {
-	1 = "characters/models/ctm_swat/ctm_swat_variante.vmdl"
-	2 = "characters/models/ctm_swat/ctm_swat_variantf.vmdl"
-	3 = "characters/models/ctm_swat/ctm_swat_varianth.vmdl"
-	...
+	// class behavior, values will not be inherited from base class
+	"enabled"	"1"
+	"team_default"	"1"
+
+	// Class properties here..
+}
+"HumanClass2"
+{
+	"enabled"	"1"
+	"team_default"	"1"
+
+	"base"		"HumanClass1"
+	// Class properties overriding base class here..
 }
 ```
 
