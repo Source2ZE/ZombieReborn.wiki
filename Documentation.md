@@ -38,16 +38,19 @@ _It will appear as an invalid output, but it will work on a live server_
 ## Config files
 ### weapons.cfg
 * In this file, you can specify the knockback per weapon, which is multiplied by the existing global knockback scale
-* We package some default knockback values, such as below, but these can be changed at ease
+* You can also disable specific weapons, which will block humans from being able to pick them up
+* We package some default values, such as below, but these can be changed at ease
 
 ```
-"hegrenade"
+"bizon"
 {
-	"knockback" = 3.0
+	"enabled"		"1"
+	"knockback"		"1.0"
 }
-"inferno" // molotov and incgrenade knockback
+"hegrenade_projectile"// hegrenade explosion knockback
 {
-	"knockback" = 5.0
+	"enabled"		"1"
+	"knockback"		"3.0"
 }
 ```
 
