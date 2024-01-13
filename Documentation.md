@@ -7,7 +7,7 @@ With the remake of the Zombie:Reloaded plugin into CS2 with Zombie:Reborn, a new
 To disable zombie respawns, create an additional output on whatever entity triggers the nuke targeting `zr_toggle_respawn`, using whatever delay is necessary, and using one of the following three inputs:
 - `Trigger` - A simple toggle: Disables respawning if it's enabled, enables respawning if it's disabled
 - `Disable` - Disables respawning if it's enabled, does nothing if already disabled
-- `Trigger` - Enables respawning if it's disabled, enables respawning if already enabled
+- `Enable` - Enables respawning if it's disabled, does nothing if already enabled
 
 Here is an example of using `Trigger` to immediately toggle zombie respawning in Hammer:
 
