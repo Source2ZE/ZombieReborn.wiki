@@ -47,7 +47,7 @@ _It will appear as an invalid output, but it will work on a live server_
 	"enabled"		"1"
 	"knockback"		"1.0"
 }
-"hegrenade_projectile"// hegrenade explosion knockback
+"hegrenade_projectile" // hegrenade explosion knockback
 {
 	"enabled"		"1"
 	"knockback"		"3.0"
