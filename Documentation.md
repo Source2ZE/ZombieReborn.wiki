@@ -27,7 +27,7 @@ _It will appear as an invalid output, but it will work on a live server_
 | zr_infect_spawn_time_min     | 15            | Minimum time in which Mother Zombies should be picked, after round start
 | zr_infect_spawn_time_max     | 15            | Maximum time in which Mother Zombies should be picked, after round start
 | zr_infect_spawn_mz_ratio     | 7             | Ratio of all Players to Mother Zombies to be spawned at round start
-| zr_infect_spawn_mz_min_count | 2             | Minimum amount of Mother Zombies to be spawned at round start
+| zr_infect_spawn_mz_min_count | 1             | Minimum amount of Mother Zombies to be spawned at round start
 | zr_respawn_delay             | 5.0           | Time before a zombie is respawned
 | zr_default_winner_team       | 1             | Which team wins when time ran out [1 = Draw, 2 = Zombies, 3 = Humans]
 | zr_infinite_ammo             | 1             | Whether to enable infinite reserve ammo on weapons
