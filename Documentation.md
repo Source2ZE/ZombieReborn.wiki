@@ -1,9 +1,15 @@
 This is a small writeup of how to use the various features in Zombie:Reborn.
 
 ***
-## RespawnToggle
-* In previous iterations of Zombie:Reloaded, "Repeat Killer" would automatically detect the ending of the map and disable respawning, this however caused a lot of false positives. In Zombie:Reborn, we have left it up to the mappers to decide when the plugin should stop zombie respawning
-* Alongside the trigger_hurt for the nuke, or the mappers preferred method of ending the round, they will need to fire an additional output to a logic_relay Zombie:Reborn creates with the targetname "zr_toggle_respawn" (such as seen below):
+## Toggling Respawn
+With the remake of the Zombie:Reloaded plugin into CS2 with Zombie:Reborn, a new feature has been added that mappers need to use to disable (or re-enable) zombie respawns, typically after a "nuke" at the end of the map. This replaces the old `trigger_hurt` based automatic "repeat kill detectors", which were often vulnerable to false positives.
+
+To disable zombie respawns, create an additional output on whatever entity triggers the nuke targeting `zr_toggle_respawn`, using whatever delay is necessary, and using one of the following three inputs:
+- `Trigger` - A simple toggle: Disables respawning if it's enabled, enables respawning if it's disabled
+- `Disable` - Disables respawning if it's enabled, does nothing if already disabled
+- `Trigger` - Enables respawning if it's disabled, enables respawning if already enabled
+
+Here is an example of using `Trigger` to immediately toggle zombie respawning in Hammer:
 
 ![image](https://user-images.githubusercontent.com/47224085/231277918-4bdc8c52-30eb-4231-9746-8c8a61608469.png)
 
