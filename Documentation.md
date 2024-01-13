@@ -36,9 +36,6 @@ _It will appear as an invalid output, but it will work on a live server_
 
 ***
 ## Config files
-### MapConfigs
-* Essentially the same as in Zombie:Reloaded, create a cfg file (inside cfg/zr/maps/) with the exact mapname and everything inside the file will be executed on map start
-
 ### weapons.cfg
 * In this file, you can specify the knockback per weapon, which is multiplied by the existing global knockback scale
 * We package some default knockback values, such as below, but these can be changed at ease
