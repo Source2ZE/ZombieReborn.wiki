@@ -55,10 +55,10 @@ _It will appear as an invalid output, but it will work on a live server_
 ```
 
 ### playerclass.cfg
-* This file allows you to edit the "classes" as previously seen in Zombie:Reloaded. It is a significantly more flexible approach, allowing inheritence from the default class
-* Each team has a base class, Humans and Zombies, several properties can be edited in each "Base" class, alongside other variations of the "Base" class (for different models, health values, etc.)
-* Alongside that, we apply a default MotherZombie class to all those who are picked to be the first infected
-* Multiple models are allowed per class/subclass, where if multiple are specified, one will be chosen at random per player
+* This file allows you to edit the "classes" as previously seen in Zombie:Reloaded. It is a significantly more flexible approach, allowing chained inheritance from other classes
+* Classes that specify a base class inherit everything from that class, other than `enabled` and `team_default`
+* Each player will be randomly assigned a class that has `team_default` enabled for their team
+* Alongside that, mother zombies will always be assigned the `MotherZombie` class, if it exists
 
 ```
 "model"
@@ -70,38 +70,25 @@ _It will appear as an invalid output, but it will work on a live server_
 }
 ```
 
-* Some models have different skins, such as the Isaac Clarke model with 5 skins (skin indexes 0-4). Add a max_skin_index entry for each model index that uses skins, with the max skin index value to use. Skins will be chosen at random per player.
-
-```
-"model"
-{
-	1 = "characters/models/s2ze/isaac_clarke/isaac_clarke.vmdl"
-}
-"max_skin_index"
-{
-	1 = 4
-}
-```
-
 * We have several properties that can be applied to both Humans and Zombies
 
 ```
-"health" = 100
-"scale" = 1.0
-"color" = {
-	r = 255
-	g = 255
-	b = 255
-}
+"health"	"100"
+"model"		"characters/models/ctm_fbi/ctm_fbi.vmdl"
+"skin"		"0"
+"color"		"255 255 255"
+"scale"		"1.0"
+"speed"		"1.0"
+"gravity"	"1.0"
 ```
 
-* And some properties that _should_ only be applied to Zombies, but it is not limited to that class
+* And some properties that are specific to zombie classes
 
 ```
-"health_regen_count" = 250
-"health_regen_interval" = 5
+"health_regen_count"	"250"
+"health_regen_interval"	"5.0"
 ```
 
-_All of these values can be easily edited, the .cfg files can be found in cfg/zr/_
+All of these values can be easily edited, the .cfg files can be found in `/game/csgo/addons/cs2fixes/configs/zr`
 
 ***
