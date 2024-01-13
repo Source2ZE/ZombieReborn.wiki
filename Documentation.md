@@ -89,6 +89,6 @@ _It will appear as an invalid output, but it will work on a live server_
 "health_regen_interval"	"5.0"
 ```
 
-All of these values can be easily edited, the .cfg files can be found in `/game/csgo/addons/cs2fixes/configs/zr`
+All of these values can be easily edited, the .cfg files can be found in `addons/cs2fixes/configs/zr`. Ensure you rename the files to remove the `.example` extension.
 
 ***
