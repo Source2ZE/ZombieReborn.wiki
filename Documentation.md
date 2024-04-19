@@ -2,7 +2,9 @@ This is a small writeup of how to use the various features in Zombie:Reborn.
 
 ***
 ## Toggling Respawn
-With the remake of the Zombie:Reloaded plugin into CS2 with Zombie:Reborn, a new feature has been added that mappers need to use to disable (or re-enable) zombie respawns, typically after a "nuke" at the end of the map. This replaces the old `trigger_hurt` based automatic "repeat kill detectors", which were often vulnerable to false positives.
+With our remake of Zombie:Reloaded into CS2 as Zombie:Reborn, and also supported by other CS2 ZE implementations, a new feature has been added that mappers need to use to disable (or re-enable) zombie respawns, typically after a "nuke" at the end of the map. This replaces the old `trigger_hurt` based automatic "repeat kill detectors", which were often vulnerable to false positives.
+
+**All CS2 Zombie Escape maps with a nuke ending must implement this to ensure gamemode compatibility.**
 
 To toggle zombie respawning, create an additional output on whatever entity triggers the nuke targeting `zr_toggle_respawn`, using whatever delay is necessary, with one of the following inputs:
 - `Trigger` - A simple toggle: Disables respawns if enabled, enables respawns if disabled
